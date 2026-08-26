@@ -17,7 +17,7 @@
 <div class="wp-block-columns"><!-- wp:column {"width":"100%"} -->
 <div class="wp-block-column" style="flex-basis:100%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":1,"textColor":"white"} -->
-<h1 class="has-white-color has-text-color">News</h1>
+<h1 class="has-white-color has-text-color"><?php echo esc_html__( 'News', 'edublock' ); ?></h1>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -29,7 +29,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"white"} -->
-<p class="has-white-color has-text-color">Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in.</p>
+<p class="has-white-color has-text-color"><?php echo esc_html__( 'Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
@@ -46,11 +46,11 @@
 <div class="wp-block-group"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textAlign":"left","textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size">Latest News</h2>
+<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Latest News', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -79,7 +79,7 @@
 
 <!-- wp:post-excerpt /-->
 
-<!-- wp:read-more {"content":"\u003cstrong\u003eRead more →\u003c/strong\u003e","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"backgroundColor":"white","textColor":"secondary"} /-->
+<!-- wp:read-more {"content":"\u003cstrong\u003e<?php echo esc_html__( 'Read more', 'edublock' ); ?> →\u003c/strong\u003e","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"backgroundColor":"white","textColor":"secondary"} /-->
 
 <!-- wp:spacer {"height":"71px"} -->
 <div style="height:71px" aria-hidden="true" class="wp-block-spacer"></div>

@@ -113,7 +113,7 @@ function edublock_admin_page_content() {
 
 							<ul class="edublock-useful-links">
                                 <li>
-                                    <strong><a href="https://www.wpzoom.com/themes/edublock-pro/" target="_blank"><?php echo esc_html__( 'EduBlock PRO', 'edublock' ); ?></a> - <em>NEW</em></strong>
+                                    <strong><a href="https://www.wpzoom.com/themes/edublock-pro/" target="_blank"><?php echo esc_html__( 'EduBlock PRO', 'edublock' ); ?></a> - <em><?php echo esc_html__( 'NEW', 'edublock' ); ?></em></strong>
                                 </li>
 								<li>
 									<a href="https://www.wpzoom.com/documentation/edublock/" target="_blank"><?php echo esc_html__( 'EduBlock Documentation', 'edublock' ); ?></a>

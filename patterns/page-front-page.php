@@ -21,20 +21,20 @@
 <div class="wp-block-columns"><!-- wp:column {"width":"62%"} -->
 <div class="wp-block-column" style="flex-basis:62%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"textAlign":"left","level":1,"style":{"typography":{"lineHeight":"1.2"}},"textColor":"white","fontSize":"max-60"} -->
-<h1 class="has-text-align-left has-white-color has-text-color has-max-60-font-size" style="line-height:1.2">Launching our Students into Bright Futures</h1>
+<h1 class="has-text-align-left has-white-color has-text-color has-max-60-font-size" style="line-height:1.2"><?php echo esc_html__( 'Launching our Students into Bright Futures', 'edublock' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"left"} -->
-<p class="has-text-align-left">This is some dummy copy. You’re not really <br>supposed to read this dummy copy.</p>
+<p class="has-text-align-left"><?php /* translators: %s: line break tag. */ printf( esc_html__( 'This is some dummy copy. You’re not really %ssupposed to read this dummy copy.', 'edublock' ), '<br>' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"left"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"wpz-alt-button"} -->
-<div class="wp-block-button wpz-alt-button"><a class="wp-block-button__link wp-element-button">Apply now</a></div>
+<div class="wp-block-button wpz-alt-button"><a class="wp-block-button__link wp-element-button"><?php echo esc_html__( 'Apply now', 'edublock' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"style":{"spacing":{"padding":{"top":"8px","right":"24px","bottom":"8px","left":"24px"}}},"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" style="padding-top:8px;padding-right:24px;padding-bottom:8px;padding-left:24px">Schedule a Visit</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" style="padding-top:8px;padding-right:24px;padding-bottom:8px;padding-left:24px"><?php echo esc_html__( 'Schedule a Visit', 'edublock' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
@@ -63,13 +63,13 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"100%","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column is-vertically-aligned-center" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;flex-basis:100%"><!-- wp:heading {"textAlign":"left","level":4,"textColor":"white"} -->
-<h4 class="has-text-align-left has-white-color has-text-color">Registration</h4>
+<h4 class="has-text-align-left has-white-color has-text-color"><?php echo esc_html__( 'Registration', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
 <!-- wp:paragraph {"textColor":"lightgrey"} -->
-<p class="has-lightgrey-color has-text-color">Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus.</p>
+<p class="has-lightgrey-color has-text-color"><?php echo esc_html__( 'Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"50px"} -->
@@ -77,7 +77,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}},"elements":{"link":{"color":{"text":"var:preset|color|secondary"}}}},"fontSize":"small"} -->
-<p class="has-link-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Apply now </strong>→</a></p>
+<p class="has-link-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Apply now', 'edublock' ); ?> </strong>→</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -91,13 +91,13 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"100%","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column is-vertically-aligned-center" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;flex-basis:100%"><!-- wp:heading {"textAlign":"left","level":4,"textColor":"white"} -->
-<h4 class="has-text-align-left has-white-color has-text-color">Latest news</h4>
+<h4 class="has-text-align-left has-white-color has-text-color"><?php echo esc_html__( 'Latest news', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
 <!-- wp:paragraph {"textColor":"lightgrey"} -->
-<p class="has-lightgrey-color has-text-color">Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus.</p>
+<p class="has-lightgrey-color has-text-color"><?php echo esc_html__( 'Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"50px"} -->
@@ -105,7 +105,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}},"elements":{"link":{"color":{"text":"var:preset|color|secondary"}}}},"fontSize":"small"} -->
-<p class="has-link-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#">Read now →</a></p>
+<p class="has-link-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><?php echo esc_html__( 'Read now', 'edublock' ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -119,13 +119,13 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"100%","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column is-vertically-aligned-center" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;flex-basis:100%"><!-- wp:heading {"textAlign":"left","level":4,"textColor":"white"} -->
-<h4 class="has-text-align-left has-white-color has-text-color">Discover us</h4>
+<h4 class="has-text-align-left has-white-color has-text-color"><?php echo esc_html__( 'Discover us', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
 <!-- wp:paragraph {"textColor":"lightgrey"} -->
-<p class="has-lightgrey-color has-text-color">Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus.</p>
+<p class="has-lightgrey-color has-text-color"><?php echo esc_html__( 'Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"50px"} -->
@@ -133,7 +133,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}},"elements":{"link":{"color":{"text":"var:preset|color|secondary"}}}},"fontSize":"small"} -->
-<p class="has-link-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#">Learn more →</a></p>
+<p class="has-link-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><?php echo esc_html__( 'Learn more', 'edublock' ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -153,11 +153,11 @@
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-primary-color has-text-color has-max-48-font-size">Instruction for students</h2>
+<h2 class="has-primary-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Instruction for students', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -177,15 +177,15 @@
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4,"textColor":"primary"} -->
-<h4 class="has-primary-color has-text-color">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut</h4>
+<h4 class="has-primary-color has-text-color"><?php echo esc_html__( 'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type.</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><a href="#">Learn more →</a></p>
+<p><a href="#"><?php echo esc_html__( 'Learn more', 'edublock' ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -195,15 +195,15 @@
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-primary-color has-text-color has-large-font-size">Tempus urna et pharetra pharetra massa nisi massa ultricies</h4>
+<h4 class="has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Tempus urna et pharetra pharetra massa nisi massa ultricies', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type.</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><a href="#">Learn more →</a></p>
+<p><a href="#"><?php echo esc_html__( 'Learn more', 'edublock' ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -213,15 +213,15 @@
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-primary-color has-text-color has-large-font-size">Amet mattis vulputate enim nulla aliquet porttitor lacus luctus</h4>
+<h4 class="has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Amet mattis vulputate enim nulla aliquet porttitor lacus luctus', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type.</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><a href="#">Learn more →</a></p>
+<p><a href="#"><?php echo esc_html__( 'Learn more', 'edublock' ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -258,7 +258,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":3,"textColor":"white","fontSize":"max-36"} -->
-<h3 class="has-text-align-left has-white-color has-text-color has-max-36-font-size">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</h3>
+<h3 class="has-text-align-left has-white-color has-text-color has-max-36-font-size"><?php echo esc_html__( 'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.', 'edublock' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"30px"} -->
@@ -266,7 +266,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"align":"left","textColor":"lightgrey","fontSize":"small"} -->
-<p class="has-text-align-left has-lightgrey-color has-text-color has-small-font-size">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content.</p>
+<p class="has-text-align-left has-lightgrey-color has-text-color has-small-font-size"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"30px"} -->
@@ -275,7 +275,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"wpz-alt-button"} -->
-<div class="wp-block-button wpz-alt-button"><a class="wp-block-button__link wp-element-button">Learn more</a></div>
+<div class="wp-block-button wpz-alt-button"><a class="wp-block-button__link wp-element-button"><?php echo esc_html__( 'Learn more', 'edublock' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
@@ -294,11 +294,11 @@
 <div id="explore" class="wp-block-group"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textAlign":"left","textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size">Explore our university</h2>
+<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Explore our university', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -315,7 +315,7 @@
 <div class="wp-block-columns" style="border-radius:0px"><!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}}} -->
 <div class="wp-block-column" style="border-style:none;border-width:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>history.jpg","id":5940,"dimRatio":80,"minHeight":270,"minHeightUnit":"px","gradient":"black-primary","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient has-black-primary-gradient-background"></span><img class="wp-block-cover__image-background wp-image-5940" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>history.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Our history →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Our history', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -323,7 +323,7 @@
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>campus.jpg","id":5937,"dimRatio":80,"minHeight":270,"customGradient":"linear-gradient(0deg,var(--wp--preset--color--primary) 14%,rgba(0,58,102,0) 48%)","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(0deg,var(--wp--preset--color--primary) 14%,rgba(0,58,102,0) 48%)"></span><img class="wp-block-cover__image-background wp-image-5937" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>campus.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Our campus →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Our campus', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -331,7 +331,7 @@
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>Curriculum-1.jpg","id":5948,"dimRatio":80,"minHeight":270,"customGradient":"linear-gradient(0deg,var(--wp--preset--color--primary) 13%,rgba(0,58,102,0) 51%)","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(0deg,var(--wp--preset--color--primary) 13%,rgba(0,58,102,0) 51%)"></span><img class="wp-block-cover__image-background wp-image-5948" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>Curriculum-1.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Curriculum →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Curriculum', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -339,7 +339,7 @@
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}}} -->
 <div class="wp-block-column" style="border-style:none;border-width:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>sport-play-jump-basketball-action-indoor-539676-pxhere.com.jpg","id":5939,"dimRatio":80,"minHeight":270,"gradient":"black-primary","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient has-black-primary-gradient-background"></span><img class="wp-block-cover__image-background wp-image-5939" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>sport-play-jump-basketball-action-indoor-539676-pxhere.com.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Sports →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Sports', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
@@ -349,7 +349,7 @@
 <div class="wp-block-columns" style="border-radius:0px"><!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}}} -->
 <div class="wp-block-column" style="border-style:none;border-width:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>hat-university-school-event-graduate-college-1190561-pxhere.com.jpg","id":5941,"dimRatio":80,"minHeight":270,"minHeightUnit":"px","customGradient":"linear-gradient(0deg,var(--wp--preset--color--primary) 21%,rgba(0,58,102,0) 64%)","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(0deg,var(--wp--preset--color--primary) 21%,rgba(0,58,102,0) 64%)"></span><img class="wp-block-cover__image-background wp-image-5941" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>hat-university-school-event-graduate-college-1190561-pxhere.com.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Alumni →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Alumni', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -357,7 +357,7 @@
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>t4.png","id":5942,"dimRatio":80,"minHeight":270,"customGradient":"linear-gradient(0deg,var(--wp--preset--color--primary) 17%,rgba(0,58,102,0) 62%)","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(0deg,var(--wp--preset--color--primary) 17%,rgba(0,58,102,0) 62%)"></span><img class="wp-block-cover__image-background wp-image-5942" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>t4.png" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Teachers →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Teachers', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -365,7 +365,7 @@
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-column" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>t5.png","id":5943,"dimRatio":80,"minHeight":270,"gradient":"black-primary","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient has-black-primary-gradient-background"></span><img class="wp-block-cover__image-background wp-image-5943" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>t5.png" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Volunteers →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Volunteers', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -373,7 +373,7 @@
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}}} -->
 <div class="wp-block-column" style="border-style:none;border-width:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>events.jpg","id":5944,"dimRatio":80,"minHeight":270,"customGradient":"linear-gradient(0deg,var(--wp--preset--color--primary) 0%,rgba(0,58,102,0) 70%)","contentPosition":"bottom left","className":"is-style-round-corners","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","right":"var:preset|spacing|small","bottom":"var:preset|spacing|small","left":"var:preset|spacing|small"}}}} -->
 <div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-round-corners" style="padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);min-height:270px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-80 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(0deg,var(--wp--preset--color--primary) 0%,rgba(0,58,102,0) 70%)"></span><img class="wp-block-cover__image-background wp-image-5944" alt="" src="<?php echo esc_url( get_theme_file_uri() ) . '/assets/images/'; ?>events.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong>Events →</strong></a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><strong><?php echo esc_html__( 'Events', 'edublock' ); ?> →</strong></a></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
@@ -388,11 +388,11 @@
 <div id="img-right" class="wp-block-group"><!-- wp:columns {"verticalAlignment":"top"} -->
 <div class="wp-block-columns are-vertically-aligned-top"><!-- wp:column {"verticalAlignment":"top","width":"40%"} -->
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:40%"><!-- wp:heading {"textAlign":"left","textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size">Find Your<br>Program</h2>
+<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size"><?php /* translators: %s: line break tag. */ printf( esc_html__( 'Find Your%sProgram', 'edublock' ), '<br>' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed egestas egestas fringilla phasellus faucibus scelerisque eleifend donec pretium.<br><br>Sed enim ut sem viverra aliquet. Consectetur a erat nam at lectus urna duis. Malesuada nunc vel risus commodo viverra maecenas.</p>
+<p class="has-header-footer-color has-text-color"><?php /* translators: %s: line break tags. */ printf( esc_html__( 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed egestas egestas fringilla phasellus faucibus scelerisque eleifend donec pretium.%sSed enim ut sem viverra aliquet. Consectetur a erat nam at lectus urna duis. Malesuada nunc vel risus commodo viverra maecenas.', 'edublock' ), '<br><br>' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"40px"} -->
@@ -400,7 +400,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"left":"0","top":"0","right":"0","bottom":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#">Learn more →</a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><?php echo esc_html__( 'Learn more', 'edublock' ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -439,20 +439,20 @@
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"textAlign":"left","level":3,"textColor":"white","fontSize":"max-48"} -->
-<h3 class="has-text-align-left has-white-color has-text-color has-max-48-font-size">Meet our Students</h3>
+<h3 class="has-text-align-left has-white-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Meet our Students', 'edublock' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"left","textColor":"lightgrey"} -->
-<p class="has-text-align-left has-lightgrey-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-text-align-left has-lightgrey-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"left"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"wpz-alt-button"} -->
-<div class="wp-block-button wpz-alt-button"><a class="wp-block-button__link wp-element-button">Alumni Spotlight</a></div>
+<div class="wp-block-button wpz-alt-button"><a class="wp-block-button__link wp-element-button"><?php echo esc_html__( 'Alumni Spotlight', 'edublock' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"style":{"spacing":{"padding":{"top":"8px","right":"24px","bottom":"8px","left":"24px"}}},"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" style="padding-top:8px;padding-right:24px;padding-bottom:8px;padding-left:24px">Read Stories</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" style="padding-top:8px;padding-right:24px;padding-bottom:8px;padding-left:24px"><?php echo esc_html__( 'Read Stories', 'edublock' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
@@ -474,11 +474,11 @@
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textAlign":"left","textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size">Choose a Course</h2>
+<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Choose a Course', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -503,7 +503,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"100%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:100%"><!-- wp:heading {"level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-primary-color has-text-color has-large-font-size">Engineering</h4>
+<h4 class="has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Engineering', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -511,7 +511,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Non arcu risus quis varius</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Non arcu risus quis varius', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -529,7 +529,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Velit scelerisque in dictum</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Velit scelerisque in dictum', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -547,7 +547,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Amet mattis vulputate enim</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Amet mattis vulputate enim', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -565,7 +565,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Turpis egestas sed tempus urna</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Turpis egestas sed tempus urna', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -583,7 +583,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Interdum posuere lorem ipsum</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Interdum posuere lorem ipsum', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -607,7 +607,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"100%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:100%"><!-- wp:heading {"level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-primary-color has-text-color has-large-font-size">Economics</h4>
+<h4 class="has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Economics', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -615,7 +615,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Non arcu risus quis varius</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Non arcu risus quis varius', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -633,7 +633,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Velit scelerisque in dictum</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Velit scelerisque in dictum', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -651,7 +651,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Amet mattis vulputate enim</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Amet mattis vulputate enim', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -669,7 +669,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Turpis egestas sed tempus urna</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Turpis egestas sed tempus urna', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -687,7 +687,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Interdum posuere lorem ipsum</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Interdum posuere lorem ipsum', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -711,7 +711,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"100%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:100%"><!-- wp:heading {"level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-primary-color has-text-color has-large-font-size">Education</h4>
+<h4 class="has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Education', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -719,7 +719,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Non arcu risus quis varius</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Non arcu risus quis varius', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -737,7 +737,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Velit scelerisque in dictum</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Velit scelerisque in dictum', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -755,7 +755,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Amet mattis vulputate enim</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Amet mattis vulputate enim', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -773,7 +773,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Turpis egestas sed tempus urna</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Turpis egestas sed tempus urna', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -791,7 +791,7 @@
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|header-footer"}}}},"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color has-link-color"><a href="#">Interdum posuere lorem ipsum</a></p>
+<p class="has-header-footer-color has-text-color has-link-color"><a href="#"><?php echo esc_html__( 'Interdum posuere lorem ipsum', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -814,7 +814,7 @@
 
 <!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"80px","bottom":"80px"}}},"backgroundColor":"primary","className":"site-content","layout":{"type":"constrained"}} -->
 <main class="wp-block-group alignfull site-content has-primary-background-color has-background" id="links-4col" style="margin-top:0;padding-top:80px;padding-bottom:80px"><!-- wp:heading {"textAlign":"center","level":3,"textColor":"white"} -->
-<h3 class="has-text-align-center has-white-color has-text-color">Educational Opportunities</h3>
+<h3 class="has-text-align-center has-white-color has-text-color"><?php echo esc_html__( 'Educational Opportunities', 'edublock' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"60px"} -->
@@ -828,7 +828,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Admissions</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Admissions', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -838,7 +838,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Updates</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Updates', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -848,7 +848,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Curriculum</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Curriculum', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -858,7 +858,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Calendar</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Calendar', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -874,7 +874,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">How to Apply</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'How to Apply', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -884,7 +884,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Academics</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Academics', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -894,7 +894,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Location</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Location', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -904,7 +904,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Tuition &amp; Fees</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Tuition &amp; Fees', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></main>
@@ -919,11 +919,11 @@
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textAlign":"left","textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size">Latest News</h2>
+<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Latest News', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -970,7 +970,7 @@
 <div class="wp-block-columns"><!-- wp:column {"width":"15.5%"} -->
 <div class="wp-block-column" style="flex-basis:15.5%"><!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"border":{"radius":"4px"}},"className":"is-style-outline-background"} -->
-<div class="wp-block-button is-style-outline-background"><a class="wp-block-button__link wp-element-button" href="#" style="border-radius:4px">Read all news</a></div>
+<div class="wp-block-button is-style-outline-background"><a class="wp-block-button__link wp-element-button" href="#" style="border-radius:4px"><?php echo esc_html__( 'Read all news', 'edublock' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
@@ -1005,7 +1005,7 @@
 <div class="wp-block-group"><!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"large"} -->
-<p class="has-white-color has-text-color has-link-color has-large-font-size"><a href="#">Study with us</a></p>
+<p class="has-white-color has-text-color has-link-color has-large-font-size"><a href="#"><?php echo esc_html__( 'Study with us', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -1021,7 +1021,7 @@
 <!-- /wp:separator -->
 
 <!-- wp:paragraph {"align":"left","textColor":"lightgrey"} -->
-<p class="has-text-align-left has-lightgrey-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy.</p>
+<p class="has-text-align-left has-lightgrey-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -1031,7 +1031,7 @@
 <div class="wp-block-group"><!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"large"} -->
-<p class="has-white-color has-text-color has-link-color has-large-font-size"><a href="#">Scholarships</a></p>
+<p class="has-white-color has-text-color has-link-color has-large-font-size"><a href="#"><?php echo esc_html__( 'Scholarships', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -1047,7 +1047,7 @@
 <!-- /wp:separator -->
 
 <!-- wp:paragraph {"align":"left","textColor":"lightgrey"} -->
-<p class="has-text-align-left has-lightgrey-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy.</p>
+<p class="has-text-align-left has-lightgrey-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -1057,7 +1057,7 @@
 <div class="wp-block-group"><!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false,"align":"wide","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}},"border":{"radius":"0px","width":"0px","style":"none"}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center is-not-stacked-on-mobile" style="border-style:none;border-width:0px;border-radius:0px;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"center","width":"95%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:95%"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"large"} -->
-<p class="has-white-color has-text-color has-link-color has-large-font-size"><a href="#">Student Life</a></p>
+<p class="has-white-color has-text-color has-link-color has-large-font-size"><a href="#"><?php echo esc_html__( 'Student Life', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -1073,7 +1073,7 @@
 <!-- /wp:separator -->
 
 <!-- wp:paragraph {"align":"left","textColor":"lightgrey"} -->
-<p class="has-text-align-left has-lightgrey-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy.</p>
+<p class="has-text-align-left has-lightgrey-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
@@ -1099,11 +1099,11 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"left","level":4,"textColor":"white","fontSize":"large"} -->
-<h4 class="has-text-align-left has-white-color has-text-color has-large-font-size">Eva Lester</h4>
+<h4 class="has-text-align-left has-white-color has-text-color has-large-font-size"><?php echo esc_html__( 'Eva Lester', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"background"} -->
-<p class="has-background-color has-text-color">Student Affairs Operations Administrator</p>
+<p class="has-background-color has-text-color"><?php echo esc_html__( 'Student Affairs Operations Administrator', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
@@ -1116,11 +1116,11 @@
 
 <!-- wp:column {"width":"100%"} -->
 <div class="wp-block-column" style="flex-basis:100%"><!-- wp:heading {"textAlign":"left","textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size">Teacher<br>Spotlight</h2>
+<h2 class="has-text-align-left has-primary-color has-text-color has-max-48-font-size"><?php /* translators: %s: line break tag. */ printf( esc_html__( 'Teacher%sSpotlight', 'edublock' ), '<br>' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -1135,7 +1135,7 @@
 
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level":4,"style":{"typography":{"lineHeight":"1.5"}},"textColor":"white"} -->
-<h4 class="has-white-color has-text-color" style="line-height:1.5">Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas.</h4>
+<h4 class="has-white-color has-text-color" style="line-height:1.5"><?php echo esc_html__( 'Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas.', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
@@ -1155,19 +1155,19 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"32px"}},"textColor":"white"} -->
-<h3 class="has-white-color has-text-color" style="font-size:32px">Research Centers</h3>
+<h3 class="has-white-color has-text-color" style="font-size:32px"><?php echo esc_html__( 'Research Centers', 'edublock' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:columns {"verticalAlignment":"top"} -->
 <div class="wp-block-columns are-vertically-aligned-top"><!-- wp:column {"verticalAlignment":"top","width":"50%","layout":{"type":"default"}} -->
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:50%"><!-- wp:paragraph {"textColor":"lightgrey"} -->
-<p class="has-lightgrey-color has-text-color">Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in.</p>
+<p class="has-lightgrey-color has-text-color"><?php echo esc_html__( 'Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"top","width":"50%","layout":{"type":"default"}} -->
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:50%"><!-- wp:paragraph {"textColor":"lightgrey"} -->
-<p class="has-lightgrey-color has-text-color">Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas.</p>
+<p class="has-lightgrey-color has-text-color"><?php echo esc_html__( 'Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -1187,13 +1187,13 @@
 <!-- wp:columns {"verticalAlignment":"top"} -->
 <div class="wp-block-columns are-vertically-aligned-top"><!-- wp:column {"verticalAlignment":"top","width":"50%","layout":{"type":"default"}} -->
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:50%"><!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas.</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( 'Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"top","width":"50%","layout":{"type":"default"}} -->
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:50%"><!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">Tempus urna et pharetra pharetra massa massa ultricies. Sodales ut etiam sit amet nisl purus. Velit scelerisque in dictum non consectetur a erat.</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( 'Tempus urna et pharetra pharetra massa massa ultricies. Sodales ut etiam sit amet nisl purus. Velit scelerisque in dictum non consectetur a erat.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

@@ -25,7 +25,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
-<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#">Apply</a></p>
+<p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="#"><?php echo esc_html__( 'Apply', 'edublock' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

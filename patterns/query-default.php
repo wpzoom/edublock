@@ -29,7 +29,7 @@
 
 <!-- wp:post-excerpt /-->
 
-<!-- wp:read-more {"content":"\u003cstrong\u003eRead more →\u003c/strong\u003e","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"backgroundColor":"white","textColor":"secondary"} /-->
+<!-- wp:read-more {"content":"\u003cstrong\u003e<?php echo esc_html__( 'Read more', 'edublock' ); ?> →\u003c/strong\u003e","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"backgroundColor":"white","textColor":"secondary"} /-->
 
 <!-- wp:spacer {"height":"71px"} -->
 <div style="height:71px" aria-hidden="true" class="wp-block-spacer"></div>
