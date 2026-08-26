@@ -8,7 +8,7 @@
 ?>
 <!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"80px","bottom":"80px"}}},"backgroundColor":"primary","className":"site-content","layout":{"type":"constrained"}} -->
 <main class="wp-block-group alignfull site-content has-primary-background-color has-background" id="links-4col" style="margin-top:0;padding-top:80px;padding-bottom:80px"><!-- wp:heading {"textAlign":"center","level":3,"textColor":"white"} -->
-<h3 class="has-text-align-center has-white-color has-text-color">Educational Opportunities</h3>
+<h3 class="has-text-align-center has-white-color has-text-color"><?php echo esc_html__( 'Educational Opportunities', 'edublock' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"60px"} -->
@@ -22,7 +22,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Admissions</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Admissions', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -32,7 +32,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Updates</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Updates', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -42,7 +42,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Curriculum</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Curriculum', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -52,7 +52,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Calendar</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Calendar', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -68,7 +68,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">How to Apply</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'How to Apply', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -78,7 +78,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Academics</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Academics', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -88,7 +88,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Location</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Location', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 
@@ -98,7 +98,7 @@
 <!-- /wp:outermost/icon-block -->
 
 <!-- wp:heading {"textAlign":"center","level":4,"textColor":"primary","fontSize":"large"} -->
-<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size">Tuition &amp; Fees</h4>
+<h4 class="has-text-align-center has-primary-color has-text-color has-large-font-size"><?php echo esc_html__( 'Tuition &amp; Fees', 'edublock' ); ?></h4>
 <!-- /wp:heading --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></main>

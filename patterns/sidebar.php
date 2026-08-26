@@ -9,7 +9,7 @@
 <!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color"><strong>SHARE</strong></p>
+<p class="has-tertiary-color has-text-color"><strong><?php echo esc_html__( 'SHARE', 'edublock' ); ?></strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:outermost/social-sharing {"iconColor":"tertiary","iconColorValue":"#6C6C77","className":"is-style-logos-only","style":{"spacing":{"blockGap":"14px"}}} -->
@@ -32,7 +32,7 @@
 
 <!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading -->
-<h2>Latest news</h2>
+<h2><?php echo esc_html__( 'Latest news', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:separator {"backgroundColor":"lightgrey","className":"is-style-wide"} -->
@@ -48,7 +48,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading -->
-<h2>Tags</h2>
+<h2><?php echo esc_html__( 'Tags', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:separator {"backgroundColor":"lightgrey","className":"is-style-wide"} -->

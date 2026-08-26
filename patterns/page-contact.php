@@ -17,7 +17,7 @@
 <div class="wp-block-columns"><!-- wp:column {"width":"100%"} -->
 <div class="wp-block-column" style="flex-basis:100%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":1,"textColor":"white"} -->
-<h1 class="has-white-color has-text-color">Contact</h1>
+<h1 class="has-white-color has-text-color"><?php echo esc_html__( 'Contact', 'edublock' ); ?></h1>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -29,7 +29,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"white"} -->
-<p class="has-white-color has-text-color">Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in.</p>
+<p class="has-white-color has-text-color"><?php echo esc_html__( 'Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
@@ -47,11 +47,11 @@
 <!-- wp:columns {"verticalAlignment":"top","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-top" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:column {"verticalAlignment":"top","width":"50%","style":{"spacing":{"padding":{"right":"7%"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-column is-vertically-aligned-top" style="padding-right:7%;flex-basis:50%"><!-- wp:heading {"textColor":"primary","fontSize":"max-36"} -->
-<h2 class="has-primary-color has-text-color has-max-36-font-size">Get in touch</h2>
+<h2 class="has-primary-color has-text-color has-max-36-font-size"><?php echo esc_html__( 'Get in touch', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"40px"} -->
@@ -72,7 +72,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"level":4,"textColor":"primary"} -->
-<h4 class="has-primary-color has-text-color">Address</h4>
+<h4 class="has-primary-color has-text-color"><?php echo esc_html__( 'Address', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"10px"} -->
@@ -80,7 +80,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"header-footer"} -->
-<p class="has-header-footer-color has-text-color">1500 Broadway, New York, NY 10036, United States</p>
+<p class="has-header-footer-color has-text-color"><?php echo esc_html__( '1500 Broadway, New York, NY 10036, United States', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
@@ -98,7 +98,7 @@
 
 <!-- wp:column {"verticalAlignment":"top"} -->
 <div class="wp-block-column is-vertically-aligned-top"><!-- wp:heading {"level":4,"textColor":"primary"} -->
-<h4 class="has-primary-color has-text-color">Email</h4>
+<h4 class="has-primary-color has-text-color"><?php echo esc_html__( 'Email', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"10px"} -->
@@ -124,7 +124,7 @@
 
 <!-- wp:column {"verticalAlignment":"top"} -->
 <div class="wp-block-column is-vertically-aligned-top"><!-- wp:heading {"level":4,"textColor":"primary"} -->
-<h4 class="has-primary-color has-text-color">Phone</h4>
+<h4 class="has-primary-color has-text-color"><?php echo esc_html__( 'Phone', 'edublock' ); ?></h4>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"10px"} -->
@@ -143,20 +143,20 @@
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:50%"><!-- wp:html -->
 <form action="#">
 
-  <label for="name">Your Name</label>
+  <label for="name"><?php echo esc_html__( 'Your Name', 'edublock' ); ?></label>
   <input type="text" id="name" name="name">
 
-  <label for="email">Your Email</label>
+  <label for="email"><?php echo esc_html__( 'Your Email', 'edublock' ); ?></label>
   <input type="text" id="email" name="email">
 
-  <label for="phone">Phone</label>
+  <label for="phone"><?php echo esc_html__( 'Phone', 'edublock' ); ?></label>
   <input type="phone" id="phone" name="phone">
 <br><br>
-  <label for="message">Your Message</label>
+  <label for="message"><?php echo esc_html__( 'Your Message', 'edublock' ); ?></label>
 
   <textarea id="message" name="message" style="height:200px"></textarea>
 
-  <input type="submit" value="Submit">
+  <input type="submit" value="<?php echo esc_attr__( 'Submit', 'edublock' ); ?>">
 
 </form>
 <!-- /wp:html --></div>
@@ -177,11 +177,11 @@
 
 <!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textAlign":"center","textColor":"primary","fontSize":"max-36"} -->
-<h2 class="has-text-align-center has-primary-color has-text-color has-max-36-font-size">Facilisi cras fermentum odio eu feugiat</h2>
+<h2 class="has-text-align-center has-primary-color has-text-color has-max-36-font-size"><?php echo esc_html__( 'Facilisi cras fermentum odio eu feugiat', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center","textColor":"tertiary"} -->
-<p class="has-text-align-center has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-text-align-center has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -212,11 +212,11 @@
 <div class="wp-block-group"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
 <div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textColor":"primary","fontSize":"max-48"} -->
-<h2 class="has-primary-color has-text-color has-max-48-font-size">Facilisi cras fermentum odio eu feugiat</h2>
+<h2 class="has-primary-color has-text-color has-max-48-font-size"><?php echo esc_html__( 'Facilisi cras fermentum odio eu feugiat', 'edublock' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people.', 'edublock' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -233,7 +233,7 @@
 <div class="wp-block-columns"><!-- wp:column {"width":"33%","style":{"spacing":{"padding":{"top":"0","right":"var:preset|spacing|large","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}},"className":"is-style-default"} -->
 <div class="wp-block-column is-style-default" style="border-style:none;border-width:0px;padding-top:0;padding-right:var(--wp--preset--spacing--large);padding-bottom:0;padding-left:0;flex-basis:33%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":5,"textColor":"primary"} -->
-<h5 class="has-primary-color has-text-color">Jimmy Banh</h5>
+<h5 class="has-primary-color has-text-color"><?php echo esc_html__( 'Jimmy Banh', 'edublock' ); ?></h5>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"5px"} -->
@@ -241,7 +241,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">Administrator</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'Administrator', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"20px"} -->
@@ -267,7 +267,7 @@
 
 <!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":5,"textColor":"primary"} -->
-<h5 class="has-primary-color has-text-color">Cynthia Howery</h5>
+<h5 class="has-primary-color has-text-color"><?php echo esc_html__( 'Cynthia Howery', 'edublock' ); ?></h5>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"5px"} -->
@@ -275,7 +275,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">Admissions officer</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'Admissions officer', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"20px"} -->
@@ -291,7 +291,7 @@
 <!-- wp:column {"width":"33%","style":{"spacing":{"padding":{"top":"0","right":"var:preset|spacing|large","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}},"className":"is-style-default"} -->
 <div class="wp-block-column is-style-default" style="border-style:none;border-width:0px;padding-top:0;padding-right:var(--wp--preset--spacing--large);padding-bottom:0;padding-left:0;flex-basis:33%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":5,"textColor":"primary"} -->
-<h5 class="has-primary-color has-text-color">Joseph Obrien</h5>
+<h5 class="has-primary-color has-text-color"><?php echo esc_html__( 'Joseph Obrien', 'edublock' ); ?></h5>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"5px"} -->
@@ -299,7 +299,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">Education administrator</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'Education administrator', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"20px"} -->
@@ -325,7 +325,7 @@
 
 <!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":5,"textColor":"primary"} -->
-<h5 class="has-primary-color has-text-color">Justin Kilgore</h5>
+<h5 class="has-primary-color has-text-color"><?php echo esc_html__( 'Justin Kilgore', 'edublock' ); ?></h5>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"5px"} -->
@@ -333,7 +333,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">Student counsellor</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'Student counsellor', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"20px"} -->
@@ -349,7 +349,7 @@
 <!-- wp:column {"width":"33%","style":{"spacing":{"padding":{"top":"0","right":"var:preset|spacing|large","bottom":"0","left":"0"}},"border":{"width":"0px","style":"none"}},"className":"is-style-default"} -->
 <div class="wp-block-column is-style-default" style="border-style:none;border-width:0px;padding-top:0;padding-right:var(--wp--preset--spacing--large);padding-bottom:0;padding-left:0;flex-basis:33%"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":5,"textColor":"primary"} -->
-<h5 class="has-primary-color has-text-color">Hannah Rich</h5>
+<h5 class="has-primary-color has-text-color"><?php echo esc_html__( 'Hannah Rich', 'edublock' ); ?></h5>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"5px"} -->
@@ -357,7 +357,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">Librarian</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'Librarian', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"20px"} -->
@@ -383,7 +383,7 @@
 
 <!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":5,"textColor":"primary"} -->
-<h5 class="has-primary-color has-text-color">Michael Hankins</h5>
+<h5 class="has-primary-color has-text-color"><?php echo esc_html__( 'Michael Hankins', 'edublock' ); ?></h5>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"5px"} -->
@@ -391,7 +391,7 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"textColor":"tertiary"} -->
-<p class="has-tertiary-color has-text-color">Security coordinator</p>
+<p class="has-tertiary-color has-text-color"><?php echo esc_html__( 'Security coordinator', 'edublock' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"20px"} -->
