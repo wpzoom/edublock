@@ -3,7 +3,7 @@ Contributors: WPZOOM
 Requires at least: 6.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.7
+Stable tag: 1.1.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,6 +14,10 @@ EduBlock is a WordPress theme for education websites that features a modern desi
 == Changelog ==
 
 = 1.1.8 =
+* New: "Edit your site with AI" card on the theme page, with one-click install of WPZOOM AI Connect
+* Improvements for WordPress 7.2
+
+= 1.1.7 =
 * Mobile menu: restored the theme's overlay colors (WordPress 7.1 started painting the open mobile menu white with white links); submenus now collapse into an accordion (tap the arrow to expand; the current page's branch opens automatically) and use the same font size as the top-level items
 * Improved translation support
 

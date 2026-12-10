@@ -1,136 +1,758 @@
-#, fuzzy
+# Copyright (C) 2026 WPZOOM
+# This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: EduBlock\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-12-16 11:26+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: EduBlock 1.1.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/edublock\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: \n"
-"Language: \n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.6.2; wp-6.0.2\n"
-"X-Domain: edublock"
+"POT-Creation-Date: 2026-12-10T19:55:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: edublock\n"
 
-#: inc/admin/theme-admin.php:116
-msgid "Are you are enjoying EduBlock? We would love to hear your feedback."
-msgstr ""
-
-#: functions.php:150
-msgid "Blog Posts"
-msgstr ""
-
-#: functions.php:68 functions.php:81
-msgid "Border"
-msgstr ""
-
-#: inc/admin/theme-admin.php:49
-msgid "Designed by "
-msgstr ""
-
-#. Name of the theme
+#. Theme Name of the theme
+#: style.css
+#: inc/admin/theme-admin.php:22
+#: inc/admin/theme-admin.php:103
 msgid "EduBlock"
 msgstr ""
 
-#: functions.php:129 inc/admin/theme-admin.php:45 inc/admin/theme-admin.php:62
-#: inc/admin/theme-admin.php:75
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.wpzoom.com/themes/edublock/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "EduBlock is a WordPress theme for education websites that features a modern design and support for the new Site Editor. It includes custom page templates with sections to showcase all the needed information for a University, College, or School website. The theme is fully GDPR-compliant and doesn't use any external Google Fonts. All fonts are locally hosted. The PRO version can be found here: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#10132; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://www.wpzoom.com/themes/edublock-pro/"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+#: inc/admin/theme-admin.php:54
+#: patterns/footer-default.php:76
+msgid "WPZOOM"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.wpzoom.com/"
+msgstr ""
+
+#: functions.php:40
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:66
+#: functions.php:100
+msgid "Fill Background"
+msgstr ""
+
+#: functions.php:67
+#: functions.php:102
+msgid "Outline Background"
+msgstr ""
+
+#: functions.php:70
+#: functions.php:83
+#: functions.php:90
+#: functions.php:96
+msgid "Shadow"
+msgstr ""
+
+#: functions.php:71
+#: functions.php:84
+msgid "Border"
+msgstr ""
+
+#: functions.php:72
+msgid "Full-height"
+msgstr ""
+
+#: functions.php:73
+#: functions.php:78
+#: functions.php:87
+msgid "Rounded"
+msgstr ""
+
+#: functions.php:74
+#: functions.php:79
+msgid "Rounded Top"
+msgstr ""
+
+#: functions.php:75
+#: functions.php:80
+msgid "Rounded Bottom"
+msgstr ""
+
+#: functions.php:85
+msgid "Pull right"
+msgstr ""
+
+#: functions.php:86
+msgid "Pull left"
+msgstr ""
+
+#: functions.php:93
+msgid "No Disc"
+msgstr ""
+
+#: functions.php:99
+msgid "Fill"
+msgstr ""
+
+#: functions.php:101
+msgid "Outline"
+msgstr ""
+
+#: functions.php:132
+#: inc/admin/theme-admin.php:49
+#: inc/admin/theme-admin.php:119
 msgid "edublock"
 msgstr ""
 
-#: inc/admin/theme-admin.php:69 inc/admin/theme-admin.php:100
-msgid "EduBlock Documentation"
+#: functions.php:137
+msgid "Footer"
+msgstr ""
+
+#: functions.php:141
+msgid "Sections"
+msgstr ""
+
+#: functions.php:145
+msgid "Header"
+msgstr ""
+
+#: functions.php:149
+msgid "Pages"
+msgstr ""
+
+#: functions.php:153
+msgid "Blog Posts"
 msgstr ""
 
 #: inc/admin/theme-admin.php:19
 msgid "EduBlock Getting Started"
 msgstr ""
 
-#: inc/admin/theme-admin.php:66
-msgid ""
-"EduBlock is a next-generation WordPress theme that adopts the Full Site "
-"Editing concept. Using the new Theme Editor, you have complete control over "
-"the design of your website. You can now change not just the colors and fonts "
-"in your theme but also make changes to the layout and global sections like "
-"the header and footer."
+#: inc/admin/theme-admin.php:23
+msgid "PRO"
 msgstr ""
 
-#. Description of the theme
-msgid ""
-"EduBlock is a next-generation WordPress theme that adopts the Full Site "
-"Editing concept. Using the new Theme Editor, you have complete control over "
-"the design of your website. You can now change not just the colors and fonts "
-"in your theme but also make changes to the layout and global sections like "
-"the header and footer. The theme is fully GDPR-compliant and doesn't use any "
-"external Google Fonts. All fonts are locally hosted. The theme bundles 6 "
-"Color Schemes and 19 Block Patterns. DEMO CONTENT &amp; Documentation can be "
-"found here: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#10132; &nbsp;&nbsp;&nbsp;&nbsp;"
-"&nbsp; https://www.wpzoom.com/documentation/edublock/"
+#: inc/admin/theme-admin.php:53
+#: patterns/footer-default.php:76
+msgid "Designed by "
+msgstr ""
+
+#: inc/admin/theme-admin.php:74
+msgid "Edit your site with AI"
+msgstr ""
+
+#: inc/admin/theme-admin.php:75
+msgid "Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask. It asks before it changes anything."
 msgstr ""
 
 #: inc/admin/theme-admin.php:77
-msgid "EduBlock PRO - Coming Soon!"
+msgid "Switch my site to a darker color palette."
 msgstr ""
 
-#: inc/admin/theme-admin.php:81
-msgid ""
-"EduBlock PRO comes packaged with numerous features to help you build "
-"beautiful websites in seconds. Get access to <strong>premium block "
-"patterns</strong>, <strong>header & footer layouts</strong>, and a <strong>1-"
-"click demo content importer</strong> to help you get started quickly."
-msgstr ""
-
-#: inc/admin/theme-admin.php:20
-msgid "EduBlock Theme"
-msgstr ""
-
-#: functions.php:96
-msgid "Fill"
-msgstr ""
-
-#: functions.php:63 functions.php:97
-msgid "Fill Background"
-msgstr ""
-
-#: functions.php:134
-msgid "Footer"
-msgstr ""
-
-#: functions.php:69
-msgid "Full-height"
+#: inc/admin/theme-admin.php:78
+msgid "Fill the homepage patterns with copy for my bakery."
 msgstr ""
 
 #: inc/admin/theme-admin.php:79
-msgid ""
-"Get Access to More Page Templates, Patterns, Header & Footer Layouts with "
-"the PRO Version!"
+msgid "Add a team section to my About page."
 msgstr ""
 
-#: inc/admin/theme-admin.php:64
-msgid "Getting Started"
+#: inc/admin/theme-admin.php:82
+msgid "Install AI Connect"
 msgstr ""
 
-#: functions.php:142
-msgid "Header"
+#: inc/admin/theme-admin.php:83
+msgid "Activate AI Connect"
 msgstr ""
 
-#. Author URI of the theme
-msgid "https://www.wpzoom.com/"
+#: inc/admin/theme-admin.php:84
+msgid "Open AI Connect"
 msgstr ""
 
-#. URI of the theme
-msgid "https://www.wpzoom.com/themes/edublock/"
+#: inc/admin/theme-admin.php:85
+msgid "Installing AI Connect…"
 msgstr ""
 
-#: inc/admin/theme-admin.php:115
+#: inc/admin/theme-admin.php:86
+msgid "Activating…"
+msgstr ""
+
+#: inc/admin/theme-admin.php:87
+msgid "Done. Opening AI Connect…"
+msgstr ""
+
+#: inc/admin/theme-admin.php:88
+msgid "That did not work:"
+msgstr ""
+
+#: inc/admin/theme-admin.php:89
+msgid "Install it from WordPress instead"
+msgstr ""
+
+#: inc/admin/theme-admin.php:90
+msgid "WPZOOM AI Connect needs WordPress 6.9 or newer."
+msgstr ""
+
+#: inc/admin/theme-admin.php:91
+msgid "You are not allowed to install plugins on this site."
+msgstr ""
+
+#: inc/admin/theme-admin.php:92
+msgid "You are not allowed to activate plugins on this site."
+msgstr ""
+
+#: inc/admin/theme-admin.php:93
+msgid "WordPress could not write the plugin files here."
+msgstr ""
+
+#: inc/admin/theme-admin.php:94
+msgid "Works with"
+msgstr ""
+
+#: inc/admin/theme-admin.php:95
+msgid "Learn more about AI Connect"
+msgstr ""
+
+#: inc/admin/theme-admin.php:96
+msgid "AI features need WordPress 6.9 or newer."
+msgstr ""
+
+#: inc/admin/theme-admin.php:105
+msgid "EduBlock PRO Now Available!"
+msgstr ""
+
+#: inc/admin/theme-admin.php:107
+msgid "Get Access to More Patterns, Header & Footer Layouts with the PRO Version!"
+msgstr ""
+
+#: inc/admin/theme-admin.php:109
+msgid "EduBlock PRO comes packaged with numerous features to help you build beautiful websites in seconds. Get access to <strong>premium block patterns</strong>, <strong>header & footer layouts</strong>, and a <strong>1-click demo content importer</strong> to help you get started quickly."
+msgstr ""
+
+#: inc/admin/theme-admin.php:113
+msgid "Get EduBlock PRO &rarr;"
+msgstr ""
+
+#: inc/admin/theme-admin.php:121
+msgid "Getting Started with EduBlock Lite"
+msgstr ""
+
+#: inc/admin/theme-admin.php:123
+msgid "EduBlock is a next-generation WordPress theme that adopts the Full Site Editing concept. Using the new Theme Editor, you have complete control over the design of your website. You can now change not just the colors and fonts in your theme but also make changes to the layout and global sections like the header and footer."
+msgstr ""
+
+#: inc/admin/theme-admin.php:126
+#: inc/admin/theme-admin.php:156
+msgid "EduBlock Documentation"
+msgstr ""
+
+#: inc/admin/theme-admin.php:142
+msgid "Get EduBlock PRO!"
+msgstr ""
+
+#: inc/admin/theme-admin.php:143
+msgid "We've released EduBlock PRO, an advanced version of the EduBlock theme. The PRO version includes additional patterns, header & footer layouts, and more."
+msgstr ""
+
+#: inc/admin/theme-admin.php:144
+msgid "Get the PRO Version &rarr;"
+msgstr ""
+
+#: inc/admin/theme-admin.php:149
+msgid "Useful Links"
+msgstr ""
+
+#: inc/admin/theme-admin.php:153
+msgid "EduBlock PRO"
+msgstr ""
+
+#: inc/admin/theme-admin.php:153
+msgid "NEW"
+msgstr ""
+
+#: inc/admin/theme-admin.php:159
+msgid "Support"
+msgstr ""
+
+#: inc/admin/theme-admin.php:162
+msgid "View our Premium Themes"
+msgstr ""
+
+#: inc/admin/theme-admin.php:165
+msgid "View our Premium Plugins"
+msgstr ""
+
+#: inc/admin/theme-admin.php:171
 msgid "Leave us a review"
 msgstr ""
 
-#: functions.php:90
-msgid "No Disc"
+#: inc/admin/theme-admin.php:172
+msgid "Are you are enjoying EduBlock? We would love to hear your feedback."
+msgstr ""
+
+#: inc/admin/theme-admin.php:173
+msgid "Submit a review"
+msgstr ""
+
+#: patterns/courses.php
+msgctxt "Pattern title"
+msgid "Courses"
+msgstr ""
+
+#: patterns/courses.php:17
+#: patterns/page-front-page.php:477
+msgid "Choose a Course"
+msgstr ""
+
+#: patterns/courses.php:21
+#: patterns/explore.php:22
+#: patterns/page-about.php:248
+#: patterns/page-about.php:443
+#: patterns/page-about.php:463
+#: patterns/page-about.php:614
+#: patterns/page-about.php:814
+#: patterns/page-blog.php:53
+#: patterns/page-contact.php:54
+#: patterns/page-contact.php:184
+#: patterns/page-contact.php:219
+#: patterns/page-front-page.php:160
+#: patterns/page-front-page.php:301
+#: patterns/page-front-page.php:446
+#: patterns/page-front-page.php:481
+#: patterns/page-front-page.php:926
+#: patterns/page-front-page.php:1123
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people."
+msgstr ""
+
+#: patterns/courses.php:46
+#: patterns/page-front-page.php:506
+msgid "Engineering"
+msgstr ""
+
+#: patterns/courses.php:54
+#: patterns/courses.php:158
+#: patterns/courses.php:262
+#: patterns/page-front-page.php:514
+#: patterns/page-front-page.php:618
+#: patterns/page-front-page.php:722
+msgid "Non arcu risus quis varius"
+msgstr ""
+
+#: patterns/courses.php:72
+#: patterns/courses.php:176
+#: patterns/courses.php:280
+#: patterns/page-front-page.php:532
+#: patterns/page-front-page.php:636
+#: patterns/page-front-page.php:740
+msgid "Velit scelerisque in dictum"
+msgstr ""
+
+#: patterns/courses.php:90
+#: patterns/courses.php:194
+#: patterns/courses.php:298
+#: patterns/page-front-page.php:550
+#: patterns/page-front-page.php:654
+#: patterns/page-front-page.php:758
+msgid "Amet mattis vulputate enim"
+msgstr ""
+
+#: patterns/courses.php:108
+#: patterns/courses.php:212
+#: patterns/courses.php:316
+#: patterns/page-about.php:509
+#: patterns/page-front-page.php:568
+#: patterns/page-front-page.php:672
+#: patterns/page-front-page.php:776
+msgid "Turpis egestas sed tempus urna"
+msgstr ""
+
+#: patterns/courses.php:126
+#: patterns/courses.php:230
+#: patterns/courses.php:334
+#: patterns/page-front-page.php:586
+#: patterns/page-front-page.php:690
+#: patterns/page-front-page.php:794
+msgid "Interdum posuere lorem ipsum"
+msgstr ""
+
+#: patterns/courses.php:150
+#: patterns/page-front-page.php:610
+msgid "Economics"
+msgstr ""
+
+#: patterns/courses.php:254
+#: patterns/page-front-page.php:714
+msgid "Education"
+msgstr ""
+
+#: patterns/explore.php
+msgctxt "Pattern title"
+msgid "Explore our University"
+msgstr ""
+
+#: patterns/explore.php:18
+#: patterns/page-front-page.php:297
+msgid "Explore our university"
+msgstr ""
+
+#: patterns/explore.php:39
+#: patterns/page-about.php:244
+#: patterns/page-front-page.php:318
+msgid "Our history"
+msgstr ""
+
+#: patterns/explore.php:47
+#: patterns/page-front-page.php:326
+msgid "Our campus"
+msgstr ""
+
+#: patterns/explore.php:55
+#: patterns/features.php:45
+#: patterns/page-front-page.php:334
+#: patterns/page-front-page.php:851
+msgid "Curriculum"
+msgstr ""
+
+#: patterns/explore.php:63
+#: patterns/page-front-page.php:342
+msgid "Sports"
+msgstr ""
+
+#: patterns/explore.php:73
+#: patterns/page-front-page.php:352
+msgid "Alumni"
+msgstr ""
+
+#: patterns/explore.php:81
+#: patterns/page-front-page.php:360
+msgid "Teachers"
+msgstr ""
+
+#: patterns/explore.php:89
+#: patterns/page-front-page.php:368
+msgid "Volunteers"
+msgstr ""
+
+#: patterns/explore.php:97
+#: patterns/page-front-page.php:376
+msgid "Events"
+msgstr ""
+
+#: patterns/features.php
+msgctxt "Pattern title"
+msgid "Departmens"
+msgstr ""
+
+#: patterns/features.php:11
+#: patterns/page-front-page.php:817
+msgid "Educational Opportunities"
+msgstr ""
+
+#: patterns/features.php:25
+#: patterns/page-front-page.php:831
+msgid "Admissions"
+msgstr ""
+
+#: patterns/features.php:35
+#: patterns/page-front-page.php:841
+msgid "Updates"
+msgstr ""
+
+#: patterns/features.php:55
+#: patterns/page-front-page.php:861
+msgid "Calendar"
+msgstr ""
+
+#: patterns/features.php:71
+#: patterns/page-front-page.php:877
+msgid "How to Apply"
+msgstr ""
+
+#: patterns/features.php:81
+#: patterns/page-front-page.php:887
+msgid "Academics"
+msgstr ""
+
+#: patterns/features.php:91
+#: patterns/page-front-page.php:897
+msgid "Location"
+msgstr ""
+
+#: patterns/features.php:101
+#: patterns/page-front-page.php:907
+msgid "Tuition &amp; Fees"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer-default.php:18
+#: patterns/page-about.php:51
+#: patterns/page-front-page.php:269
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content."
+msgstr ""
+
+#: patterns/footer-default.php:34
+msgid "Explore"
+msgstr ""
+
+#: patterns/footer-default.php:42
+msgid "Resources"
+msgstr ""
+
+#: patterns/footer-default.php:50
+msgid "Newsletter"
+msgstr ""
+
+#: patterns/footer-default.php:54
+msgid "Sign up with your email address to receive our weekly news"
+msgstr ""
+
+#: patterns/footer-default.php:59
+msgid "Email address"
+msgstr ""
+
+#: patterns/footer-default.php:60
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/footer-default.php:72
+msgid "Copyright ©"
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php
+msgctxt "Pattern title"
+msgid "Call-to-action with text, button."
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php:12
+msgid "Thinking about joining our team?"
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php:16
+msgid "Check out our open positions, or drop us a line, say hi."
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php:23
+msgid "View Job Openings"
+msgstr ""
+
+#: patterns/general-cta-button.php
+msgctxt "Pattern title"
+msgid "Call-to-action with text, button"
+msgstr ""
+
+#. translators: %s: line break tag.
+#: patterns/general-cta-button.php:18
+#, php-format
+msgid "Ready to enroll in %sour University?"
+msgstr ""
+
+#: patterns/general-cta-button.php:25
+#: patterns/page-contact.php:50
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php
+msgctxt "Pattern title"
+msgid "Pricing table with list, buttons."
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:15
+msgid "Pricing Table"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:30
+msgid "Starter"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:34
+msgid "$99/year"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:44
+#: patterns/general-pricing-three-columns.php:108
+#: patterns/general-pricing-three-columns.php:172
+msgid "Feature #1"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:52
+#: patterns/general-pricing-three-columns.php:116
+#: patterns/general-pricing-three-columns.php:180
+msgid "Feature #2"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:60
+#: patterns/general-pricing-three-columns.php:124
+#: patterns/general-pricing-three-columns.php:188
+msgid "Feature #3"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:68
+#: patterns/general-pricing-three-columns.php:132
+#: patterns/general-pricing-three-columns.php:196
+msgid "Feature #4"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:76
+#: patterns/general-pricing-three-columns.php:140
+#: patterns/general-pricing-three-columns.php:204
+msgid "Feature #5"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:81
+#: patterns/general-pricing-three-columns.php:145
+#: patterns/general-pricing-three-columns.php:209
+msgid "Sign Up Now"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:94
+msgid "Professional"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:98
+msgid "$199/year"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:158
+msgid "Agency"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:162
+msgid "$399/year"
+msgstr ""
+
+#: patterns/general-team-two-columns.php
+msgctxt "Pattern title"
+msgid "Team with image, text, social icons."
+msgstr ""
+
+#: patterns/general-team-two-columns.php:17
+msgid "OUR TEAM"
+msgstr ""
+
+#. translators: %s: line break tag.
+#: patterns/general-team-two-columns.php:21
+#, php-format
+msgid "Meet the%sTeam"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:39
+#: patterns/page-about.php:634
+#: patterns/page-contact.php:236
+msgid "Jimmy Banh"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:43
+msgid "Co-founder / CEO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:47
+#: patterns/general-team-two-columns.php:69
+#: patterns/general-team-two-columns.php:91
+#: patterns/general-team-two-columns.php:119
+#: patterns/general-team-two-columns.php:141
+#: patterns/general-team-two-columns.php:163
+#: patterns/page-about.php:646
+#: patterns/page-about.php:672
+#: patterns/page-about.php:698
+#: patterns/page-about.php:730
+#: patterns/page-about.php:756
+#: patterns/page-about.php:782
+#: patterns/page-front-page.php:184
+#: patterns/page-front-page.php:202
+#: patterns/page-front-page.php:220
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type."
+msgstr ""
+
+#: patterns/general-team-two-columns.php:61
+#: patterns/page-about.php:660
+#: patterns/page-contact.php:270
+msgid "Cynthia Howery"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:65
+msgid "CCO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:83
+#: patterns/page-about.php:686
+msgid "Leo Palmieri"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:87
+msgid "CFO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:111
+#: patterns/page-about.php:718
+msgid "Randy Phillips"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:115
+msgid "COO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:133
+#: patterns/page-about.php:744
+msgid "Jennie Thompson"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:137
+msgid "CLCO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:155
+#: patterns/page-about.php:770
+msgid "Sharon Austin"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:159
+msgid "CTO"
+msgstr ""
+
+#: patterns/header-blog.php
+msgctxt "Pattern title"
+msgid "Header Blog"
+msgstr ""
+
+#: patterns/header-blog.php:21
+#: patterns/page-blog.php:20
+msgid "News"
+msgstr ""
+
+#: patterns/header-blog.php:33
+#: patterns/page-blog.php:32
+#: patterns/page-contact.php:32
+#: patterns/page-front-page.php:1164
+msgid "Cursus turpis massa tincidunt dui ut ornare. Facilisi cras fermentum odio eu feugiat pretium nibh. Gravida neque convallis a cras. Vitae elementum curabitur vitae nunc sed velit dignissim sodales. Faucibus ornare suspendisse sed nisi lacus sed viverra tellus in."
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header with site title, navigation."
+msgstr ""
+
+#: patterns/header-default.php:28
+msgid "Apply"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404 error content."
 msgstr ""
 
 #: patterns/hidden-404.php:9
@@ -138,80 +760,868 @@ msgid "Not found, error 404"
 msgstr ""
 
 #: patterns/hidden-404.php:12
-msgid ""
-"Oops, the page you are looking for does not exist or is no longer available. "
-"Everything is still awesome. Just use the search form to find your way."
+msgid "Oops, the page you are looking for does not exist or is no longer available. Everything is still awesome. Just use the search form to find your way."
 msgstr ""
 
-#: functions.php:98
-msgid "Outline"
+#: patterns/hidden-404.php:14
+msgid "Search"
 msgstr ""
 
-#: functions.php:64 functions.php:99
-msgid "Outline Background"
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "About page"
 msgstr ""
 
-#: functions.php:146
-msgid "Pages"
+#: patterns/page-about.php:15
+msgid "Learn all about us"
 msgstr ""
 
-#: functions.php:40
-msgid "Primary Menu"
+#: patterns/page-about.php:19
+#: patterns/page-front-page.php:1024
+#: patterns/page-front-page.php:1050
+#: patterns/page-front-page.php:1076
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy."
 msgstr ""
 
-#: functions.php:83
-msgid "Pull left"
+#: patterns/page-about.php:41
+msgid "Key facts about our university"
 msgstr ""
 
-#: functions.php:82
-msgid "Pull right"
+#: patterns/page-about.php:76
+msgid "the year that EduBlock University was established"
 msgstr ""
 
-#: functions.php:70 functions.php:75 functions.php:84
-msgid "Rounded"
+#: patterns/page-about.php:96
+msgid "students study at EduBlock"
 msgstr ""
 
-#: functions.php:72 functions.php:77
-msgid "Rounded Bottom"
+#: patterns/page-about.php:116
+msgid "international stundents from more than 150 countries and terittories"
 msgstr ""
 
-#: functions.php:71 functions.php:76
-msgid "Rounded Top"
+#: patterns/page-about.php:136
+msgid "size of our campus, located in Leiden, The Netherlands"
 msgstr ""
 
-#: functions.php:138
-msgid "Sections"
+#: patterns/page-about.php:162
+msgid "Gardens, greenspaces, playing fileds and recreational zones"
 msgstr ""
 
-#: functions.php:67 functions.php:80 functions.php:87 functions.php:93
-msgid "Shadow"
+#: patterns/page-about.php:182
+msgid "members of staff employed in academic, academic-related, contract research, technical and administrative roles."
 msgstr ""
 
-#: inc/admin/theme-admin.php:117
-msgid "Submit a review"
+#: patterns/page-about.php:202
+msgid "living alumni, as of May 2022"
 msgstr ""
 
-#: inc/admin/theme-admin.php:84
-msgid "Subscribe for Updates &rarr;"
+#: patterns/page-about.php:222
+msgid "Nobel laureats"
 msgstr ""
 
-#: inc/admin/theme-admin.php:103
-msgid "Support"
+#. translators: %s: line break tags.
+#: patterns/page-about.php:282
+#: patterns/page-about.php:515
+#: patterns/page-about.php:539
+#: patterns/page-front-page.php:395
+#, php-format
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed egestas egestas fringilla phasellus faucibus scelerisque eleifend donec pretium.%sSed enim ut sem viverra aliquet. Consectetur a erat nam at lectus urna duis. Malesuada nunc vel risus commodo viverra maecenas."
 msgstr ""
 
-#: inc/admin/theme-admin.php:96
-msgid "Useful Links"
+#: patterns/page-about.php:308
+#: patterns/page-about.php:338
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Sed egestas egestas fringilla phasellus faucibus scelerisque eleifend donec pretium."
 msgstr ""
 
-#: inc/admin/theme-admin.php:109
-msgid "View our Premium Plugins"
+#: patterns/page-about.php:355
+msgid "Explore all"
 msgstr ""
 
-#: inc/admin/theme-admin.php:106
-msgid "View our Premium Themes"
+#: patterns/page-about.php:394
+#: patterns/page-front-page.php:261
+msgid "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
 msgstr ""
 
-#. Author of the theme
-#: inc/admin/theme-admin.php:50
-msgid "WPZOOM"
+#: patterns/page-about.php:402
+#: patterns/page-front-page.php:1102
+msgid "Eva Lester"
+msgstr ""
+
+#: patterns/page-about.php:406
+#: patterns/page-front-page.php:1106
+msgid "Student Affairs Operations Administrator"
+msgstr ""
+
+#: patterns/page-about.php:439
+msgid "Our vision"
+msgstr ""
+
+#: patterns/page-about.php:447
+#: patterns/page-about.php:467
+#: patterns/page-about.php:519
+#: patterns/page-about.php:543
+#: patterns/page-front-page.php:136
+#: patterns/page-front-page.php:188
+#: patterns/page-front-page.php:206
+#: patterns/page-front-page.php:224
+#: patterns/page-front-page.php:278
+#: patterns/page-front-page.php:403
+msgid "Learn more"
+msgstr ""
+
+#: patterns/page-about.php:459
+msgid "Our values"
+msgstr ""
+
+#: patterns/page-about.php:485
+#: patterns/page-about.php:574
+#: patterns/page-contact.php:180
+#: patterns/page-contact.php:215
+msgid "Facilisi cras fermentum odio eu feugiat"
+msgstr ""
+
+#: patterns/page-about.php:533
+msgid "Quis lectus nulla at volutpat diam ut."
+msgstr ""
+
+#. translators: %s: line break tags.
+#: patterns/page-about.php:578
+#, php-format
+msgid "In nibh mauris cursus mattis. Risus pretium quam vulputate dignissim suspendisse. Cursus turpis massa tincidunt dui ut ornare lectus sit.%sSenectus et netus et malesuada fames ac turpis. Sapien faucibus et molestie ac feugiat sed lectus vestibulum mattis. Viverra justo nec ultrices dui sapien eget mi proin sed. Sed lectus vestibulum mattis ullamcorper velit sed ullamcorper morbi."
+msgstr ""
+
+#: patterns/page-about.php:583
+msgid "Ut enim ad minim veniam"
+msgstr ""
+
+#: patterns/page-about.php:587
+msgid "Excepteur sint occaecat"
+msgstr ""
+
+#: patterns/page-about.php:591
+msgid "Duis aute irure dolor in reprehenderit"
+msgstr ""
+
+#: patterns/page-about.php:610
+msgid "Our people"
+msgstr ""
+
+#: patterns/page-about.php:642
+#: patterns/page-contact.php:244
+msgid "Administrator"
+msgstr ""
+
+#: patterns/page-about.php:668
+#: patterns/page-contact.php:278
+msgid "Admissions officer"
+msgstr ""
+
+#: patterns/page-about.php:694
+msgid "Financial manager"
+msgstr ""
+
+#: patterns/page-about.php:726
+msgid "Facilities keeper"
+msgstr ""
+
+#: patterns/page-about.php:752
+msgid "Human resources consultant"
+msgstr ""
+
+#: patterns/page-about.php:778
+msgid "Communications officer"
+msgstr ""
+
+#: patterns/page-about.php:810
+msgid "Want to book a visit, make an enquiry? Please feel free to get in touch"
+msgstr ""
+
+#: patterns/page-about.php:823
+msgid "Contact us"
+msgstr ""
+
+#: patterns/page-about.php:838
+msgid "Sign up to receive the latest news and events from us"
+msgstr ""
+
+#: patterns/page-about.php:844
+#: patterns/page-contact.php:146
+msgid "Your Name"
+msgstr ""
+
+#: patterns/page-about.php:846
+#: patterns/page-contact.php:149
+msgid "Your Email"
+msgstr ""
+
+#: patterns/page-about.php:848
+#: patterns/page-contact.php:159
+msgid "Submit"
+msgstr ""
+
+#: patterns/page-blog.php
+msgctxt "Pattern title"
+msgid "Blog page"
+msgstr ""
+
+#: patterns/page-blog.php:49
+#: patterns/page-front-page.php:922
+msgid "Latest News"
+msgstr ""
+
+#: patterns/page-blog.php:82
+#: patterns/query-default.php:32
+msgid "Read more"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact"
+msgstr ""
+
+#: patterns/page-contact.php:20
+msgid "Contact"
+msgstr ""
+
+#: patterns/page-contact.php:75
+msgid "Address"
+msgstr ""
+
+#: patterns/page-contact.php:83
+msgid "1500 Broadway, New York, NY 10036, United States"
+msgstr ""
+
+#: patterns/page-contact.php:101
+msgid "Email"
+msgstr ""
+
+#: patterns/page-contact.php:127
+#: patterns/page-contact.php:152
+msgid "Phone"
+msgstr ""
+
+#: patterns/page-contact.php:155
+msgid "Your Message"
+msgstr ""
+
+#: patterns/page-contact.php:294
+msgid "Joseph Obrien"
+msgstr ""
+
+#: patterns/page-contact.php:302
+msgid "Education administrator"
+msgstr ""
+
+#: patterns/page-contact.php:328
+msgid "Justin Kilgore"
+msgstr ""
+
+#: patterns/page-contact.php:336
+msgid "Student counsellor"
+msgstr ""
+
+#: patterns/page-contact.php:352
+msgid "Hannah Rich"
+msgstr ""
+
+#: patterns/page-contact.php:360
+msgid "Librarian"
+msgstr ""
+
+#: patterns/page-contact.php:386
+msgid "Michael Hankins"
+msgstr ""
+
+#: patterns/page-contact.php:394
+msgid "Security coordinator"
+msgstr ""
+
+#: patterns/page-front-page.php
+msgctxt "Pattern title"
+msgid "Homepage"
+msgstr ""
+
+#: patterns/page-front-page.php:24
+msgid "Launching our Students into Bright Futures"
+msgstr ""
+
+#. translators: %s: line break tag.
+#: patterns/page-front-page.php:28
+#, php-format
+msgid "This is some dummy copy. You’re not really %ssupposed to read this dummy copy."
+msgstr ""
+
+#: patterns/page-front-page.php:33
+#: patterns/page-front-page.php:80
+msgid "Apply now"
+msgstr ""
+
+#: patterns/page-front-page.php:37
+msgid "Schedule a Visit"
+msgstr ""
+
+#: patterns/page-front-page.php:66
+msgid "Registration"
+msgstr ""
+
+#: patterns/page-front-page.php:72
+#: patterns/page-front-page.php:100
+#: patterns/page-front-page.php:128
+msgid "Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus."
+msgstr ""
+
+#: patterns/page-front-page.php:94
+#: patterns/sidebar.php:35
+msgid "Latest news"
+msgstr ""
+
+#: patterns/page-front-page.php:108
+msgid "Read now"
+msgstr ""
+
+#: patterns/page-front-page.php:122
+msgid "Discover us"
+msgstr ""
+
+#: patterns/page-front-page.php:156
+msgid "Instruction for students"
+msgstr ""
+
+#: patterns/page-front-page.php:180
+msgid "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut"
+msgstr ""
+
+#: patterns/page-front-page.php:198
+msgid "Tempus urna et pharetra pharetra massa nisi massa ultricies"
+msgstr ""
+
+#: patterns/page-front-page.php:216
+msgid "Amet mattis vulputate enim nulla aliquet porttitor lacus luctus"
+msgstr ""
+
+#. translators: %s: line break tag.
+#: patterns/page-front-page.php:391
+#, php-format
+msgid "Find Your%sProgram"
+msgstr ""
+
+#: patterns/page-front-page.php:442
+msgid "Meet our Students"
+msgstr ""
+
+#: patterns/page-front-page.php:451
+msgid "Alumni Spotlight"
+msgstr ""
+
+#: patterns/page-front-page.php:455
+msgid "Read Stories"
+msgstr ""
+
+#: patterns/page-front-page.php:973
+msgid "Read all news"
+msgstr ""
+
+#: patterns/page-front-page.php:1008
+msgid "Study with us"
+msgstr ""
+
+#: patterns/page-front-page.php:1034
+msgid "Scholarships"
+msgstr ""
+
+#: patterns/page-front-page.php:1060
+msgid "Student Life"
+msgstr ""
+
+#. translators: %s: line break tag.
+#: patterns/page-front-page.php:1119
+#, php-format
+msgid "Teacher%sSpotlight"
+msgstr ""
+
+#: patterns/page-front-page.php:1138
+#: patterns/page-front-page.php:1170
+#: patterns/page-front-page.php:1190
+msgid "Dis parturient montes nascetur ridiculus. Vitae tortor condimentum lacinia quis vel eros. Sed odio morbi quis commodo odio aenean. Vulputate ut pharetra sit amet aliquam id diam maecenas."
+msgstr ""
+
+#: patterns/page-front-page.php:1158
+msgid "Research Centers"
+msgstr ""
+
+#: patterns/page-front-page.php:1196
+msgid "Tempus urna et pharetra pharetra massa massa ultricies. Sodales ut etiam sit amet nisl purus. Velit scelerisque in dictum non consectetur a erat."
+msgstr ""
+
+#: patterns/query-default.php
+msgctxt "Pattern title"
+msgid "List of posts in one column."
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:12
+msgid "SHARE"
+msgstr ""
+
+#: patterns/sidebar.php:51
+msgid "Tags"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "About"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Homepage"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Contact"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full-width Post"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "No Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Secondary to Light"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Black to Tertiary"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Header & Footer"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Tertiary"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "LightGrey"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+#: styles/archivo.json
+#: styles/cormorant.json
+#: styles/nunito.json
+#: styles/philosopher.json
+#: styles/roboto-condensed.json
+msgctxt "Color name"
+msgid "Light Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "xSmall"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "xLarge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sans Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Archivo"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Alegreya"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bitter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cormorant Garamond"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Crimson Pro"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "DM Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Epilogue"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Figtree"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "IBM Plex Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "IBM Plex Mono"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Josefin Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Jost"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Lexend"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Libre Baskerville"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Libre Franklin"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Lora"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Merriweather"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Mulish"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Nunito"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Philosopher"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Playfair Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Quicksand"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Roboto"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Roboto Condensed"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Rubik"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Source Sans Pro"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Source Serif Pro"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Space Grotesk"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Urbanist"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Work Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Yeseva One"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "xLarge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "36px"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "48px"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "60px"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "72px"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Call-to-action"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Comments"
+msgstr ""
+
+#: styles/archivo.json
+msgctxt "Style variation name"
+msgid "Archivo"
+msgstr ""
+
+#: styles/cormorant.json
+msgctxt "Style variation name"
+msgid "Cormorant Garamond"
+msgstr ""
+
+#: styles/nunito.json
+msgctxt "Style variation name"
+msgid "Nunito"
+msgstr ""
+
+#: styles/philosopher.json
+msgctxt "Style variation name"
+msgid "Philosopher"
+msgstr ""
+
+#: styles/roboto-condensed.json
+msgctxt "Style variation name"
+msgid "Roboto Condensed"
 msgstr ""
