@@ -63,6 +63,43 @@ function edublock_admin_page_content() {
 				<div class="edublock-grid-content">
 					<div class="edublock-body">
 
+						<?php
+						// WPZOOM AI Connect: the shared AI card (mark, prompts as chat messages, one-click install or "Open AI Connect").
+						// Only where it can run (WordPress 6.9+, the Abilities API).
+						if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) && 'unsupported' !== WPZOOM_AI_Connect_Installer::state() ) {
+							echo '<style>.edublock-body > .wpzoom-aic-card{max-width:none;margin:0 0 32px}</style>';
+							WPZOOM_AI_Connect_Installer::card(
+								array(
+									'source'  => 'edublock-theme-dashboard',
+									'title'   => __( 'Edit your site with AI', 'edublock' ),
+									'text'    => __( 'Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask. It asks before it changes anything.', 'edublock' ),
+									'prompts' => array(
+										__( 'Switch my site to a darker color palette.', 'edublock' ),
+										__( 'Fill the homepage patterns with copy for my bakery.', 'edublock' ),
+										__( 'Add a team section to my About page.', 'edublock' ),
+									),
+									'labels'  => array(
+										'install'           => __( 'Install AI Connect', 'edublock' ),
+										'activate'          => __( 'Activate AI Connect', 'edublock' ),
+										'open'              => __( 'Open AI Connect', 'edublock' ),
+										'installing'        => __( 'Installing AI Connect…', 'edublock' ),
+										'activating'        => __( 'Activating…', 'edublock' ),
+										'done'              => __( 'Done. Opening AI Connect…', 'edublock' ),
+										'failed'            => __( 'That did not work:', 'edublock' ),
+										'fallback'          => __( 'Install it from WordPress instead', 'edublock' ),
+										'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'edublock' ),
+										'error_install'     => __( 'You are not allowed to install plugins on this site.', 'edublock' ),
+										'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'edublock' ),
+										'error_files'       => __( 'WordPress could not write the plugin files here.', 'edublock' ),
+										'works_with'        => __( 'Works with', 'edublock' ),
+										'learn_more'        => __( 'Learn more about AI Connect', 'edublock' ),
+										'unsupported'       => __( 'AI features need WordPress 6.9 or newer.', 'edublock' ),
+									),
+								)
+							);
+						}
+						?>
+
                         <a href="https://www.wpzoom.com/themes/edublock-pro/" target="_blank"><img class="center theme_screenshot" src="<?php echo esc_url( get_template_directory_uri() . '/assets/admin/img/pro.png' ); ?>" alt="<?php echo esc_attr__( 'EduBlock', 'edublock' ); ?>" /></a>
 
                         <h1 class="edublock-title"><?php esc_html_e( 'EduBlock PRO Now Available!', 'edublock' ); ?></h1>
@@ -106,42 +143,6 @@ function edublock_admin_page_content() {
                             <p><?php echo esc_html__( 'We\'ve released EduBlock PRO, an advanced version of the EduBlock theme. The PRO version includes additional patterns, header & footer layouts, and more.', 'edublock' ); ?></p>
                             <a href="https://www.wpzoom.com/themes/edublock-pro/" class="button button-primary button-hero" style="text-decoration: none;" target="_blank"><?php esc_html_e( 'Get the PRO Version &rarr;', 'edublock' ); ?></a>
                         </div>
-
-						<?php
-						// WPZOOM AI Connect: install and activate it in one click, or open it. Only where it can run
-						// (WordPress 6.9+, the Abilities API).
-						if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) && 'unsupported' !== WPZOOM_AI_Connect_Installer::state() ) :
-							?>
-						<div class="edublock-widget">
-							<h2 class="edublock-widget-title"><?php esc_html_e( 'Edit with AI', 'edublock' ); ?></h2>
-							<p><?php esc_html_e( 'Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask: change colors and layouts, add pages and sections, or fill the patterns with your own content.', 'edublock' ); ?></p>
-							<p>
-								<?php
-								WPZOOM_AI_Connect_Installer::button(
-									array(
-										'source' => 'edublock-theme-dashboard',
-										'class'  => 'button button-primary',
-										'labels' => array(
-											'install'           => __( 'Install AI Connect', 'edublock' ),
-											'activate'          => __( 'Activate AI Connect', 'edublock' ),
-											'open'              => __( 'Open AI Connect', 'edublock' ),
-											'installing'        => __( 'Installing AI Connect…', 'edublock' ),
-											'activating'        => __( 'Activating…', 'edublock' ),
-											'done'              => __( 'Done. Opening AI Connect…', 'edublock' ),
-											'failed'            => __( 'That did not work:', 'edublock' ),
-											'fallback'          => __( 'Install it from WordPress instead', 'edublock' ),
-											'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'edublock' ),
-											'error_install'     => __( 'You are not allowed to install plugins on this site.', 'edublock' ),
-											'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'edublock' ),
-											'error_files'       => __( 'WordPress could not write the plugin files here.', 'edublock' ),
-										),
-									)
-								);
-								?>
-								<a href="<?php echo esc_url( 'https://www.wpzoom.com/plugins/ai-connect/' ); ?>" class="button" style="text-decoration: none;" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'edublock' ); ?></a>
-							</p>
-						</div>
-						<?php endif; ?>
 
 
 						<div class="edublock-widget">
