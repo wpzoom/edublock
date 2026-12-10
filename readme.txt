@@ -13,6 +13,9 @@ EduBlock is a WordPress theme for education websites that features a modern desi
 
 == Changelog ==
 
+= Unreleased =
+* New: "Edit with AI" on the theme page, with one-click install of WPZOOM AI Connect
+
 = 1.1.8 =
 * Mobile menu: restored the theme's overlay colors (WordPress 7.1 started painting the open mobile menu white with white links); submenus now collapse into an accordion (tap the arrow to expand; the current page's branch opens automatically) and use the same font size as the top-level items
 * Improved translation support

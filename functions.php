@@ -166,6 +166,9 @@ if ( ! function_exists( 'edublock_register_block_pattern_categories' ) ) {
 // Theme Admin Page
 require get_template_directory() . '/inc/admin/theme-admin.php';
 
+// WPZOOM AI Connect installer: one-click install of WPZOOM AI Connect from the theme page.
+require_once get_template_directory() . '/inc/class-wpzoom-ai-connect-installer.php';
+
 /*--------------------------------------------------------------
 # Enqueue Admin Scripts and Styles
 --------------------------------------------------------------*/
